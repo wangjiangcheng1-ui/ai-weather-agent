@@ -1,0 +1,12 @@
+node_modules/
+target/
+logs/
+*.log
+
+.env
+.env.*
+
+dist/
+build/
+.DS_Store
+Thumbs.db

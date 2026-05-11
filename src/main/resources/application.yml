@@ -1,0 +1,19 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: weather-agent
+
+logging:
+  level:
+    root: INFO
+
+agent:
+  llm:
+    base-url: ${LLM_BASE_URL:https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions}
+    api-key: ${LLM_API_KEY:}
+    model: ${LLM_MODEL:qwen3.5-plus}
+    timeout-seconds: ${LLM_TIMEOUT_SECONDS:600}
+  browser:
+    edge-path: ${EDGE_PATH:C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe}

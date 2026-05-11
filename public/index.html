@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>天气查询 Agent</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="chat-panel" aria-label="天气查询对话框">
+        <header class="chat-header">
+          <div>
+            <h1>天气查询 Agent</h1>
+            <p>大模型识别城市和时间，天气工具查询真实数据后再回复。</p>
+          </div>
+          <div class="status" id="status">Ready</div>
+        </header>
+
+        <div class="messages" id="messages" aria-live="polite">
+          <article class="message assistant">
+            <div class="bubble">
+              你好，我是天气查询助手。可以问我“北京今天温度”“上海明天会下雨吗”“杭州后天天气预报”。
+            </div>
+          </article>
+        </div>
+
+        <form class="composer" id="composer">
+          <input
+            id="messageInput"
+            name="message"
+            autocomplete="off"
+            maxlength="300"
+            placeholder="输入天气问题，例如：深圳明天会下雨吗"
+            aria-label="输入天气问题"
+          />
+          <button type="submit">发送</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
